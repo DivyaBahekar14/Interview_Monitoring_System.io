@@ -9,3 +9,6 @@ router.post("/save", alertController.saveAlert);
 router.post("/add", alertController.saveAlert);
 
 module.exports = router;
+
+
+
