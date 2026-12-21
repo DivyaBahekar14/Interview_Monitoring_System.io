@@ -159,6 +159,3 @@ const InterviewerDashboard = () => {
 export default InterviewerDashboard
 
 
-
-
-
